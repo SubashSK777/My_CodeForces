@@ -6,79 +6,28 @@
 
 | Total Problems | Topics |
 |---|---|
-| 9 | 8 |
+| 1 | 2 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
-- [brute force](#brute-force) (1)
-- [greedy](#greedy) (3)
-- [implementation](#implementation) (3)
-- [math](#math) (3)
-- [number theory](#number-theory) (2)
-- [sortings](#sortings) (1)
-- [strings](#strings) (3)
+- [math](#math) (1)
+- [number theory](#number-theory) (1)
 
 ---
-
-### Uncategorized
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.txt) |
-
-### brute force
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/122/A%20-%20Lucky%20Division/solution.txt) |
-
-### greedy
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/50/A%20-%20Domino%20piling/solution.txt) |
-| 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/58/A%20-%20Chat%20room/solution.txt) |
-| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
-
-### implementation
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
-| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
-| 705A | [Hulk](https://codeforces.com/contest/705/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/705/A%20-%20Hulk/solution.txt) |
 
 ### math
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 50A | [Domino piling](https://codeforces.com/contest/50/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/50/A%20-%20Domino%20piling/solution.txt) |
-| 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 122A | [Lucky Division](https://codeforces.com/contest/122/problem/A) | 1000 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/122/A%20-%20Lucky%20Division/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
-
-### sortings
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
-
-### strings
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
-| 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/58/A%20-%20Chat%20room/solution.txt) |
-| 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
-| 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
 
 ---
 
