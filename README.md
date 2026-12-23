@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 2 | 2 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [math](#math) (1)
+- [math](#math) (2)
 - [number theory](#number-theory) (1)
 
 ---
@@ -21,6 +21,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 835A | [Key races](https://codeforces.com/contest/835/problem/A) | 800 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/835/A%20-%20Key%20races/solution.txt) |
 | 1475A | [Odd Divisor](https://codeforces.com/contest/1475/problem/A) | 900 | [PyPy 3-64](https://github.com/SubashSK777/My_CodeForces/blob/HEAD/1475/A%20-%20Odd%20Divisor/solution.txt) |
 
 ### number theory
