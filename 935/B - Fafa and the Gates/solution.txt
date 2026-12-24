@@ -1,0 +1,25 @@
+n = int(input())
+s = input().strip()
+ 
+x = y = 0
+last_kingdom = 0  # 1 -> x > y, 2 -> x < y
+coins = 0
+ 
+for ch in s:
+    if ch == 'R':
+        x += 1
+    else:
+        y += 1
+ 
+    if x > y:
+        curr = 1
+    elif y > x:
+        curr = 2
+    else:
+        continue  
+ 
+    if last_kingdom != 0 and curr != last_kingdom:
+        coins += 1
+    last_kingdom = curr
+ 
+print(coins)
